@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- Website Title -->
+    <title>Smart Registration Form</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- ========================= -->
+        <!-- FORM CARD -->
+        <!-- ========================= -->
+
+        <div class="form-card">
+
+            <div class="title">
+
+                <h1>Smart Registration Form</h1>
+
+                <p>Create your account by filling in the details below.</p>
+
+            </div>
+
+            <!-- ========================= -->
+            <!-- REGISTRATION FORM -->
+            <!-- ========================= -->
+
+            <form id="registrationForm">
+
+                <!-- Full Name -->
+
+                <div class="input-group">
+
+                    <label for="fullName">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        Full Name
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name">
+
+                    <small id="nameError"></small>
+
+                </div>
+
+                <!-- Email -->
+
+                <div class="input-group">
+
+                    <label for="email">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        Email Address
+
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email">
+
+                    <small id="emailError"></small>
+
+                </div>
+
+                <!-- Phone -->
+
+                <div class="input-group">
+
+                    <label for="phone">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        Phone Number
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="phone"
+                        placeholder="Enter your phone number">
+
+                    <small id="phoneError"></small>
+
+                </div>
+
+                <!-- Password -->
+
+                <div class="input-group">
+
+                    <label for="password">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        Password
+
+                    </label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create password">
+
+                        <button
+                            type="button"
+                            id="togglePassword">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="strength-bar">
+
+                        <div id="strengthFill"></div>
+
+                    </div>
+
+                    <small id="passwordError"></small>
+
+                </div>
+
+                <!-- Confirm Password -->
+
+                <div class="input-group">
+
+                    <label for="confirmPassword">
+
+                        <i class="fa-solid fa-key"></i>
+
+                        Confirm Password
+
+                    </label>
+
+                    <div class="password-box">
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm password">
+
+                        <button
+                            type="button"
+                            id="toggleConfirmPassword">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                    <small id="confirmPasswordError"></small>
+
+                </div>
+
+                <!-- Age -->
+
+                <div class="input-group">
+
+                    <label for="age">
+
+                        <i class="fa-solid fa-cake-candles"></i>
+
+                        Age
+
+                    </label>
+
+                    <input
+                        type="number"
+                        id="age"
+                        placeholder="Enter your age">
+
+                    <small id="ageError"></small>
+
+                </div>
+
+                <!-- Gender -->
+
+                <div class="input-group">
+
+                    <label>
+
+                        <i class="fa-solid fa-venus-mars"></i>
+
+                        Gender
+
+                    </label>
+
+                    <div class="radio-group">
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Male">
+
+                            Male
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Female">
+
+                            Female
+
+                        </label>
+
+                        <label>
+
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Other">
+
+                            Other
+
+                        </label>
+
+                    </div>
+
+                    <small id="genderError"></small>
+
+                </div>
+
+                <!-- Country -->
+
+                <div class="input-group">
+
+                    <label for="country">
+
+                        <i class="fa-solid fa-earth-asia"></i>
+
+                        Country
+
+                    </label>
+
+                    <select id="country">
+
+                        <option value="">Select Country</option>
+
+                        <option>India</option>
+
+                        <option>United States</option>
+
+                        <option>United Kingdom</option>
+
+                        <option>Canada</option>
+
+                        <option>Australia</option>
+
+                        <option>Germany</option>
+
+                        <option>Japan</option>
+
+                    </select>
+
+                    <small id="countryError"></small>
+
+                </div>
+
+                <!-- Terms -->
+
+                <div class="checkbox-group">
+
+                    <input
+                        type="checkbox"
+                        id="terms">
+
+                    <label for="terms">
+
+                        I agree to the Terms & Conditions
+
+                    </label>
+
+                </div>
+
+                <small id="termsError"></small>
+
+                <!-- Success Message -->
+
+                <div id="successMessage">
+
+                </div>
+
+                <!-- Submit Button -->
+
+                <button
+                    type="submit"
+                    id="submitBtn">
+
+                    Register Now
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
